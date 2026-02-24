@@ -16,5 +16,3 @@ Computer Vision · Multimedia Forensics · Generative AI · Deep Learning · AI 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/danial-vahdati-6a652b169/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-green)](https://scholar.google.com/citations?user=FzqABy8AAAAJ&hl=en)
 
-### GitHub Stats
-![Danial's GitHub stats](https://github-readme-stats.vercel.app/api?username=Danielvahdati&show_icons=true&theme=dark)
